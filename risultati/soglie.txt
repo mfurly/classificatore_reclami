@@ -1,0 +1,9 @@
+Reclami di validazione: 10000
+Soglia   All'operatore   Risposte giuste sugli altri
+    0%            0.0%                         83.1%
+   30%            3.2%                         84.4%
+   40%           10.9%                         87.1%
+   50%           21.1%                         89.7%
+   60%           31.1%                         91.8%
+   70%           42.1%                         93.3%
+   80%           55.1%                         94.9%

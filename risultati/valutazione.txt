@@ -1,0 +1,29 @@
+Reclami di test: 63326
+F1 macro, parole chiave: 0.658
+F1 macro, modello:       0.819
+
+Modello, ufficio per ufficio:
+                            precision    recall  f1-score   support
+
+   Segnalazioni creditizie      0.870     0.803     0.835     16311
+          Recupero crediti      0.849     0.800     0.824     14891
+                     Mutui      0.928     0.908     0.918     10994
+                     Carte      0.780     0.805     0.792      7602
+Conti correnti e risparmio      0.773     0.864     0.816      5382
+     Prestiti studenteschi      0.858     0.901     0.879      4213
+            Altri prestiti      0.586     0.776     0.668      3933
+
+                  accuracy                          0.831     63326
+                 macro avg      0.806     0.837     0.819     63326
+              weighted avg      0.838     0.831     0.833     63326
+
+Errori piu' frequenti:
+  7.8% dei reclami di 'Carte' finisce in 'Conti correnti e risparmio'
+  7.6% dei reclami di 'Altri prestiti' finisce in 'Recupero crediti'
+  7.1% dei reclami di 'Segnalazioni creditizie' finisce in 'Recupero crediti'
+  7.0% dei reclami di 'Conti correnti e risparmio' finisce in 'Carte'
+  6.9% dei reclami di 'Recupero crediti' finisce in 'Segnalazioni creditizie'
+
+Con la soglia al 50%:
+  20.5% dei reclami passa all'operatore
+  89.5% degli altri va all'ufficio giusto
